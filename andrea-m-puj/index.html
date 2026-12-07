@@ -307,7 +307,7 @@ footer p{margin:0 0 8px;line-height:1.7}
           </ul>
         </div>
       </div>
-      <p class="air-note">Horas locales de cada ciudad (Punta Cana va una hora adelante de Medellín). El bebé de 18 meses viaja en brazos de un adulto, sin silla propia, sujeto a las políticas de infantes de Arajet. Si prefieren viajar con maleta, nos dicen y la cotizamos aparte.</p>
+      <p class="air-note">Horas locales de cada ciudad (Punta Cana va una hora adelante de Medellín). El bebé de 18 meses viaja sin costo, en brazos de un adulto y sin silla propia, según las políticas de infantes de Arajet. Si prefieren viajar con maleta, nos dicen y la cotizamos aparte.</p>
     </div>
   </div>
 </section>
@@ -355,7 +355,7 @@ footer p{margin:0 0 8px;line-height:1.7}
     </div>
     <div id="precio"></div>
     <div id="pay-zone"></div>
-    <p class="q-note">Valor por adulto; el bebé de 18 meses ya está incluido y no paga aparte. Incluye tiquetes ida y regreso en vuelo directo con tarifa Basic, 4 noches en el hotel elegido con todo incluido, en una habitación para los tres, y traslados aeropuerto &harr; hotel. El equivalente en pesos es una referencia a la TRM de hoy; el cobro final se hace a la TRM del día del pago.</p>
+    <p class="q-note">Valor por adulto. El bebé de 18 meses no paga nada: ni tiquete, ni hotel, ni traslados. Incluye tiquetes ida y regreso en vuelo directo con tarifa Basic, 4 noches en el hotel elegido con todo incluido, en una habitación para los tres, y traslados aeropuerto &harr; hotel. El equivalente en pesos es una referencia a la TRM de hoy; el cobro final se hace a la TRM del día del pago.</p>
   </div>
 </section>
 
@@ -386,7 +386,7 @@ footer p{margin:0 0 8px;line-height:1.7}
         <summary><span class="ac-ic yes">+</span>El plan incluye<span class="ac-ar" aria-hidden="true"></span></summary>
         <div class="ac-b">
           <ul class="lst yes">
-            <li>Tiquetes aéreos Medellín &rarr; Punta Cana &rarr; Medellín con Arajet, en vuelo directo y con impuestos incluidos, para los dos adultos y el bebé (en brazos)</li>
+            <li>Tiquetes aéreos Medellín &rarr; Punta Cana &rarr; Medellín con Arajet, en vuelo directo y con impuestos incluidos, para los dos adultos; el bebé viaja en brazos y sin costo</li>
             <li>Equipaje de la tarifa Basic: un artículo personal de hasta 6 kg por adulto</li>
             <li>Alojamiento de 4 noches, del 21 al 25 de febrero de 2027, en el hotel elegido con régimen todo incluido, en una habitación para los tres</li>
             <li>Traslados aeropuerto &harr; hotel, de llegada y de salida</li>
@@ -597,7 +597,7 @@ function render(){
     + 'Traslados aeropuerto &harr; hotel incluidos.';
 
   document.getElementById("precio").innerHTML = '<div class="rp">'
-    + '<div class="rp-who">Por adulto · el bebé ya está incluido</div>'
+    + '<div class="rp-who">Por adulto · el bebé no paga</div>'
     + '<div class="rp-l">Valor por adulto</div>'
     + '<div class="rp-big">' + usd(c.total) + '</div>'
     + '<div class="rp-sm">≈ ' + cop(c.cTotal) + '</div>'
@@ -621,7 +621,7 @@ function render(){
     "Vuelo: " + PLAN.tarifa,
     "Ida: " + PLAN.ida + " · Regreso: " + PLAN.reg,
     "Traslados aeropuerto - hotel incluidos",
-    "Valor por adulto: " + usd(c.total) + " (el bebé ya está incluido)",
+    "Valor por adulto: " + usd(c.total) + " (el bebé no paga)",
     "Reserva: " + usd(c.reserva) + " por adulto · saldo de " + usd(c.saldo) + " por adulto antes del " + LIMITE + ".",
     "Somos 2 adultos y un bebé de 18 meses.",
     "",
