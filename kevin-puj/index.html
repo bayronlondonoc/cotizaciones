@@ -5,11 +5,11 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Cotización de viaje a Punta Cana · Raíces</title>
 <meta name="robots" content="noindex, nofollow">
-<meta name="description" content="Punta Cana, República Dominicana · 17 al 21 de mayo de 2027 · 4 noches de hotel todo incluido para dos adultos. Cotización preparada por Raíces.">
+<meta name="description" content="Punta Cana, República Dominicana · 17 al 21 de mayo de 2027 · 4 noches todo incluido y traslados, para dos adultos. Cotización preparada por Raíces.">
 <link rel="icon" href="assets/marca/favicon.png">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Cotización de viaje a Punta Cana · Raíces">
-<meta property="og:description" content="Punta Cana · 17 al 21 de mayo de 2027 · 4 noches de hotel todo incluido, en seis resorts para elegir.">
+<meta property="og:description" content="Punta Cana · 17 al 21 de mayo de 2027 · 4 noches todo incluido y traslados, en seis resorts para elegir.">
 <meta property="og:image" content="https://bayronlondonoc.github.io/cotizaciones/kevin-puj/assets/destinos/hero.jpg">
 <meta property="og:url" content="https://bayronlondonoc.github.io/cotizaciones/kevin-puj/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -131,6 +131,11 @@ section{padding:clamp(54px,7.5vw,104px) 0;position:relative}
 .select-btn button:hover{background:var(--arena-soft)}
 .card.is-sel .select-btn button{background:var(--atardecer);border-color:var(--atardecer);color:#fff;cursor:default}
 
+.tr{max-width:620px;margin:0 auto;background:var(--paper);border:1.5px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow-soft);padding:24px 28px;text-align:center}
+.tr .tr-tag{display:inline-block;font-size:10.5px;letter-spacing:.13em;text-transform:uppercase;color:#fff;background:var(--oliva);padding:4px 12px;border-radius:999px;font-weight:500;margin-bottom:12px}
+.tr h3{font-size:22px;margin-bottom:8px}
+.tr p{font-size:13.5px;color:var(--ink-soft);line-height:1.7;margin:0}
+
 .lightbox{position:fixed;inset:0;z-index:400;background:rgba(22,9,4,.93);display:flex;align-items:center;justify-content:center;padding:5vh 5vw;opacity:0;pointer-events:none;transition:opacity .3s}
 .lightbox.open{opacity:1;pointer-events:auto}
 .lightbox img{max-width:100%;max-height:100%;border-radius:10px}
@@ -236,12 +241,13 @@ footer p{margin:0 0 8px;line-height:1.7}
   <div class="hero-in">
     <div class="kicker">Preparada para ustedes</div>
     <h1>Punta Cana,<br><em>frente al mar</em></h1>
-    <p class="sub">Cuatro noches todo incluido en el Caribe, del 17 al 21 de mayo. Seis resorts para elegir: miren las fotos, escojan el que más les guste y el valor se ajusta solo.</p>
+    <p class="sub">Cuatro noches todo incluido en el Caribe, del 17 al 21 de mayo, con traslados aeropuerto &harr; hotel. Seis resorts para elegir: miren las fotos, escojan el que más les guste y el valor se ajusta solo.</p>
     <div class="hero-meta">
       <span class="pill">17 al 21 de mayo de 2027</span>
       <span class="pill">4 noches</span>
       <span class="pill">2 adultos</span>
       <span class="pill">Todo incluido</span>
+      <span class="pill">Traslados incluidos</span>
     </div>
   </div>
 </header>
@@ -256,6 +262,18 @@ footer p{margin:0 0 8px;line-height:1.7}
       <p>Todos con todo incluido y una habitación para los dos. Toca el video para verlo aquí mismo y las fotos para verlas en grande.</p>
     </div>
     <div class="grid" id="grid-hoteles"></div>
+  </div>
+</section>
+
+<!-- TRASLADOS -->
+<section id="traslados">
+  <span class="rot">Traslados</span>
+  <div class="wrap">
+    <div class="tr">
+      <span class="tr-tag">Incluido en el plan</span>
+      <h3>Aeropuerto &harr; hotel</h3>
+      <p>Los recogen en el aeropuerto de Punta Cana al llegar, el lunes 17 de mayo, y los llevan de vuelta el viernes 21, con tiempo suficiente antes del vuelo.</p>
+    </div>
   </div>
 </section>
 
@@ -277,7 +295,7 @@ footer p{margin:0 0 8px;line-height:1.7}
     </div>
     <div id="precio"></div>
     <div id="pay-zone"></div>
-    <p class="q-note">Valor por persona, para 2 adultos en una habitación. Incluye 4 noches en el hotel elegido con todo incluido. No incluye tiquetes aéreos ni traslados. El equivalente en pesos es una referencia a la TRM de hoy; el cobro final se hace a la TRM del día del pago.</p>
+    <p class="q-note">Valor por persona, para 2 adultos en una habitación. Incluye 4 noches en el hotel elegido con todo incluido y los traslados aeropuerto &harr; hotel. No incluye tiquetes aéreos. El equivalente en pesos es una referencia a la TRM de hoy; el cobro final se hace a la TRM del día del pago.</p>
   </div>
 </section>
 
@@ -288,7 +306,7 @@ footer p{margin:0 0 8px;line-height:1.7}
     <div class="sec-head mid">
       <div class="eyebrow">Cómo asegurar el plan</div>
       <h2>Para separar <em>el viaje</em></h2>
-      <p>Con el 20% del valor dejan separado el hotel que elijan.</p>
+      <p>Con el 20% del valor dejan separados el hotel que elijan y los traslados.</p>
     </div>
     <div class="pay" id="pay-cards"></div>
     <div class="alert" id="pay-alert"></div>
@@ -309,6 +327,7 @@ footer p{margin:0 0 8px;line-height:1.7}
         <div class="ac-b">
           <ul class="lst yes">
             <li>Alojamiento de 4 noches, del 17 al 21 de mayo de 2027, en el hotel elegido con régimen todo incluido, en una habitación para 2 adultos</li>
+            <li>Traslados aeropuerto &harr; hotel, de llegada y de salida</li>
             <li>Acompañamiento de Raíces por WhatsApp, antes y durante el viaje</li>
           </ul>
         </div>
@@ -319,7 +338,7 @@ footer p{margin:0 0 8px;line-height:1.7}
         <div class="ac-b">
           <ul class="lst no">
             <li>Tiquetes aéreos</li>
-            <li>Traslados aeropuerto &harr; hotel (podemos cotizarlos aparte)</li>
+            <li>Otros transportes en destino (podemos cotizarlos aparte)</li>
             <li>Asistencia médica en viaje (la recomendamos; podemos cotizarla aparte)</li>
             <li>Tours y excursiones</li>
             <li>Propinas y gastos personales</li>
@@ -428,12 +447,12 @@ const HOTELES = {
 };
 // [valor, reserva, saldo] por persona, en USD
 const PRECIOS = {
-  alltra:     [407.79, 81.56, 326.23],
-  impressive: [421.62, 84.32, 337.30],
-  catalonia:  [425.77, 85.15, 340.62],
-  vistasol:   [435.31, 87.06, 348.25],
-  occidental: [459.49, 91.90, 367.59],
-  splash:     [479.57, 95.92, 383.66]
+  alltra: [457.79, 91.56, 366.23],
+  impressive: [471.62, 94.32, 377.30],
+  catalonia: [475.77, 95.15, 380.62],
+  vistasol: [485.31, 97.06, 388.25],
+  occidental: [509.49, 101.90, 407.59],
+  splash: [529.58, 105.92, 423.66]
 };
 const state = { hotel:ORDEN[0] };
 
@@ -510,7 +529,8 @@ function render(){
   const c = calc(), h = hotelActual();
 
   document.getElementById("q-resumen").innerHTML =
-    '<b>' + h.nombre + '</b> &middot; ' + h.hab + ' &middot; todo incluido &middot; ' + PLAN.noches + ' noches, ' + PLAN.fechas;
+    '<b>' + h.nombre + '</b> &middot; ' + h.hab + ' &middot; todo incluido &middot; ' + PLAN.noches + ' noches, ' + PLAN.fechas + '<br>'
+    + 'Traslados aeropuerto &harr; hotel incluidos.';
 
   document.getElementById("precio").innerHTML = '<div class="rp">'
     + '<div class="rp-who">Por persona · 2 adultos</div>'
@@ -524,7 +544,7 @@ function render(){
 
   document.getElementById("pay-zone").innerHTML = '<div class="pay-note">Reservas con <b>' + usd(c.reserva) + ' por persona</b> · pagas el saldo a más tardar el <b>' + LIMITE + '</b>.</div>';
   document.getElementById("pay-cards").innerHTML =
-    '<div class="pay-card"><div class="n">Paso 1 · Hoy</div><div class="amt">' + usd(c.reserva) + '</div><div class="cop">por persona · ≈ ' + cop(c.cReserva) + '</div><p>Con el 20% queda separado el hotel.</p></div>'
+    '<div class="pay-card"><div class="n">Paso 1 · Hoy</div><div class="amt">' + usd(c.reserva) + '</div><div class="cop">por persona · ≈ ' + cop(c.cReserva) + '</div><p>Con el 20% quedan separados el hotel y los traslados.</p></div>'
     + '<div class="pay-card"><div class="n">Paso 2 · Saldo</div><div class="amt">' + usd(c.saldo) + '</div><div class="cop">por persona · ≈ ' + cop(c.cSaldo) + '</div><p>Se paga antes de la fecha límite.</p></div>';
   document.getElementById("pay-alert").innerHTML = '<div class="ic">!</div><div><h3>Fecha límite de pago</h3>'
     + '<p>El 100% del plan debe estar pagado <b>a más tardar el ' + LIMITE + '</b>. Si el pago no se recibe a tiempo, la reserva se cancela automáticamente.</p></div>';
@@ -534,6 +554,7 @@ function render(){
     "",
     "Plan: " + PLAN.noches + " noches, " + PLAN.fechas,
     "Hotel: " + limpio(h.nombre) + " (" + h.hab + ", todo incluido)",
+    "Traslados aeropuerto - hotel incluidos",
     "Valor por persona: " + usd(c.total),
     "Reserva: " + usd(c.reserva) + " por persona · saldo de " + usd(c.saldo) + " por persona antes del " + LIMITE + ".",
     "Somos 2 adultos.",
